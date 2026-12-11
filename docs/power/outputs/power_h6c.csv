@@ -1,0 +1,13 @@
+population,target_groups,coverage,answered_volumes,excess,power
+clean_MedReasoner pooled,223,0.2,44.6,0.1,0.4256248882434842
+clean_MedReasoner pooled,223,0.2,44.6,0.2,0.8602760410981121
+clean_MedReasoner pooled,223,0.4,89.2,0.1,0.6613395018687417
+clean_MedReasoner pooled,223,0.4,89.2,0.2,0.986477858025626
+clean_MedReasoner MRI only,61,0.2,12.2,0.1,0.18871234997160613
+clean_MedReasoner MRI only,61,0.2,12.2,0.2,0.41336255109855663
+clean_MedReasoner MRI only,61,0.4,24.4,0.1,0.2853785724222472
+clean_MedReasoner MRI only,61,0.4,24.4,0.2,0.6449583317118441
+"full pooled (leaky, descriptive)",337,0.2,67.4,0.1,0.5583001049016285
+"full pooled (leaky, descriptive)",337,0.2,67.4,0.2,0.9560669344880355
+"full pooled (leaky, descriptive)",337,0.4,134.8,0.1,0.8129259841427876
+"full pooled (leaky, descriptive)",337,0.4,134.8,0.2,0.9990160944892439

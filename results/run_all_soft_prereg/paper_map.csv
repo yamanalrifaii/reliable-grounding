@@ -1,0 +1,9 @@
+paper_element,content,plan_section,files
+Table 1,"Audit: mis-scaled targets, leakage per flag (package flags and rule V), clean subsets, colour (restorable items per subset, from the colour runs' items; rows kind=colour)",§2,tables/table1_audit.csv; tables/table1_mis_scaled.csv
+Table 2,"Dice / IoU / upstream pDice per model, full vs clean_shared_strict, CIs (+ oracle rows); BiomedParse on mapped & clean_BiomedParse only, next to the other models on the same items; H2 verdict",§9,tables/table2_metrics.csv; tables/table2_biomedparse_subset.csv; tables/h2_models.csv; tables/h2_pairs.csv
+Table 3,Certified coverage and U_0.20 per signal at the primary; H4,§10.6-§11.2,tables/table3_signals.csv; tables/h4.csv
+Fig. 1,Pipeline diagram (not data-driven; drawn by hand),§10.3,-
+Fig. 2,Branch A: risk-coverage with U_c; branches B/C: certified-coverage frontier with U_c inset,"§10.7, §10.8a",figures/fig2_risk_coverage.png (A); figures/fig2_frontier.png (B/C)
+Fig. 3,"Per-cell excess risk: pooled vs Mondrian vs LOCO, H6c panel",§11.3-§11.4,figures/fig3_cells.png
+Box (B/C),"CRC joint risk, Conformal Alignment FDR, random-signal baselines",§10.10,tables/weaker_summary.csv
+Supplement,"H1, H3, H3b, H6b, H6c companions, H7, unanimously wrong, secondary grid, leaky calibration, rgcal-default sensitivity, colour, what it would take, sensitivity analyses, small-cell pool (§12)",§9-§14,tables/*.csv

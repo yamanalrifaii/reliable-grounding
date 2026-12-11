@@ -1,0 +1,13 @@
+model,subset,n_items,n_groups,metric,mean_x100,ci_low,ci_high
+medreasoner-soft-7b/soft-full-k8,full,2480,968,dice,37.44643369402149,34.91023643199971,39.70520647947061
+medreasoner-soft-7b/soft-full-k8,full,2480,968,iou,31.648895153411804,29.219312314080273,33.94301028902843
+medreasoner-soft-7b/soft-full-k8,full,2480,968,pdice,25.405924269308482,23.20392575987942,27.58438645229325
+medreasoner-soft-7b/soft-full-k8,full,2480,968,pdice_paper,18.631313118730706,17.04033502676763,20.174185287075268
+medreasoner-soft-7b/soft-full-k8,full,2480,968,failure_rate,0.08064516129032258,0.0,0.2508730390902108
+medreasoner-soft-7b/soft-full-k8,full,2480,968,dice_vw,43.898396289954924,,
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,dice,45.77757148361136,43.01755120315042,48.54358916553982
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,iou,42.077395920497615,39.584407630083916,44.581487743383555
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,pdice,33.446310707898945,30.747932617792166,36.13534298796764
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,pdice_paper,24.7890503938109,22.893727039947187,26.66552401638058
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,failure_rate,0.0,0.0,0.0
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,769,344,dice_vw,48.00461453341474,,

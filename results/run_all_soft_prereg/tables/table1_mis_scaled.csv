@@ -1,0 +1,6 @@
+source_family,clean_stratum,items,groups
+EndoVis,False,110,10
+IMIS,False,419,98
+IMIS,True,97,39
+PH2,True,20,20
+other,False,1,1

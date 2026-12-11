@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reliable-grounding"
+version = "0.1.0"
+description = "Selective-risk guarantees for language-driven medical segmentation on a corrected U-MRG-14K"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "pillow", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["rgcal*", "benchmark*", "inference*", "analysis*"]
+

@@ -1,0 +1,58 @@
+21:24:30 [start] completeness
+21:24:30 [done] completeness (0.0 s)
+21:24:30 [start] table1
+21:24:30 [done] table1 (0.0 s)
+21:24:30 [start] table2
+21:24:30 [done] table2 (0.2 s)
+21:24:30 [start] H1
+21:24:30 [done] H1 (0.7 s)
+21:24:30 [start] pillar2_table
+21:25:45 [done] pillar2_table (74.3 s)
+21:25:45 [start] primary
+21:25:48 [done] primary (3.7 s)
+21:25:48 [start] nested_bootstrap_primary
+21:26:17   bootstrap 500/500
+21:26:17 [done] nested_bootstrap_primary (28.4 s)
+21:26:17 [start] table3_ucb_frontier
+21:26:18 [done] table3_ucb_frontier (0.7 s)
+21:26:18 [start] H3
+21:26:18 [done] H3 (0.0 s)
+21:26:18 [start] H3b
+21:26:18 [done] H3b (0.4 s)
+21:26:18 [start] H4
+21:26:18 [done] H4 (0.0 s)
+21:26:18 [start] H5
+21:26:18 [done] H5 (0.0 s)
+21:26:18 [start] small_cell_pool
+21:26:18 [done] small_cell_pool (0.2 s)
+21:26:18 [start] H6
+21:26:22 H6 LOCO CT done
+21:26:26 H6 LOCO MRI done
+21:26:30 H6 LOCO XR+MG done
+21:26:33 H6 LOCO ENDO+DERM+FUNDUS+OCT done
+21:26:37 H6 LOCO PATH done
+21:26:41 H6 LOCO US done
+21:26:41 [done] H6 (23.2 s)
+21:26:41 [start] H6b
+21:26:45 [done] H6b (3.8 s)
+21:26:45 [start] H6c
+21:26:51 [done] H6c (5.9 s)
+21:26:51 [start] figure3
+21:26:51 [done] figure3 (0.1 s)
+21:26:51 [start] H7
+21:26:52 [done] H7 (0.4 s)
+21:26:52 [start] unanimously_wrong
+21:26:52 [done] unanimously_wrong (0.0 s)
+21:26:52 [start] weaker_guarantees
+21:26:53 [done] weaker_guarantees (1.9 s)
+21:26:53 [start] sensitivity
+21:27:03 [done] sensitivity (9.3 s)
+21:27:03 [start] secondary_grid
+21:27:30 [done] secondary_grid (26.9 s)
+21:27:30 [start] signal_quality
+21:27:43 [done] signal_quality (13.4 s)
+21:27:43 [start] what_it_would_take
+21:27:44 [done] what_it_would_take (1.5 s)
+21:27:44 [start] paper_map
+21:27:44 [done] paper_map (0.0 s)
+21:27:44 decisions written to results/run_all_soft_prereg/decisions.json; 0 failed step(s)

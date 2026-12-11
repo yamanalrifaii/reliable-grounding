@@ -1,0 +1,9 @@
+companion,source,target,arm,E,coverage_cw_mean,certified_frac,n_cal_mean,source_items,target_items
+reverse (complement -> 6K),complement,6K,shift,,0.0,0.0,110.0,571,571
+reverse (complement -> 6K),complement,6K,within_target,-0.05355156023689539,0.11371753875968992,0.32,171.0,571,571
+MRI only,6K,complement,shift,0.24615662841292435,0.047656105990783404,0.075,32.0,128,221
+MRI only,6K,complement,within_target,,0.0,0.0,30.0,128,221
+clean_shared_strict,6K,complement,shift,0.24526177609459676,0.1881491085018484,0.46,93.0,272,381
+clean_shared_strict,6K,complement,within_target,,0.0,0.0,69.0,272,381
+full (leaky),6K,complement,shift,0.22476134824872823,0.06839596914523387,0.29,293.0,1060,1088
+full (leaky),6K,complement,within_target,,0.0,0.0,167.0,1060,1088

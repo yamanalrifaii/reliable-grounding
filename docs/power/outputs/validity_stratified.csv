@@ -1,0 +1,25 @@
+scenario,design,alpha,delta,n_cal,mean_cov,true_viol,z_vs_delta
+homogeneous,stratified floor(G_c/2),0.2,0.1,299,0.1377,0.0455,-11.489608831945114
+homogeneous,stratified floor(G_c/2),0.25,0.1,299,0.22922,0.044,-11.805836597961951
+homogeneous,stratified floor(G_c/2),0.3,0.1,299,0.33472250000000003,0.05925,-8.590854310124099
+homogeneous,iid (same total),0.2,0.1,299,0.13927,0.04375,-11.858541225631425
+homogeneous,iid (same total),0.25,0.1,299,0.22915750000000001,0.051,-10.330107023216708
+homogeneous,iid (same total),0.3,0.1,299,0.33385000000000004,0.06075,-8.27462654410726
+heterogeneous rates,stratified floor(G_c/2),0.2,0.1,299,0.095975,0.04125,-12.385587502326153
+heterogeneous rates,stratified floor(G_c/2),0.25,0.1,299,0.17297749999999998,0.0525,-10.01387925719987
+heterogeneous rates,stratified floor(G_c/2),0.3,0.1,299,0.270215,0.05125,-10.277402395547234
+heterogeneous rates,iid (same total),0.2,0.1,299,0.0931725,0.034,-13.91402170474087
+heterogeneous rates,iid (same total),0.25,0.1,299,0.169045,0.04775,-11.015267182919857
+heterogeneous rates,iid (same total),0.3,0.1,299,0.27251,0.05525,-9.434128352835666
+rates + confident high-risk cells,stratified floor(G_c/2),0.2,0.1,299,0.06792500000000001,0.02625,-15.547865162494535
+rates + confident high-risk cells,stratified floor(G_c/2),0.25,0.1,299,0.131635,0.037,-13.281566172707194
+rates + confident high-risk cells,stratified floor(G_c/2),0.3,0.1,299,0.2270225,0.05725,-9.012491331479882
+rates + confident high-risk cells,iid (same total),0.2,0.1,299,0.0700325,0.02625,-15.547865162494535
+rates + confident high-risk cells,iid (same total),0.25,0.1,299,0.13384499999999996,0.0325,-14.230249470757709
+rates + confident high-risk cells,iid (same total),0.3,0.1,299,0.2311025,0.05575,-9.32871909749672
+adversarial: odd-G cells high-risk,stratified floor(G_c/2),0.2,0.1,299,0.01283,0.01775,-17.339822503256613
+adversarial: odd-G cells high-risk,stratified floor(G_c/2),0.25,0.1,299,0.0275975,0.021,-16.654662343553465
+adversarial: odd-G cells high-risk,stratified floor(G_c/2),0.3,0.1,299,0.055477500000000006,0.02275,-16.285729949867157
+adversarial: odd-G cells high-risk,iid (same total),0.2,0.1,299,0.0137175,0.02375,-16.074911439189265
+adversarial: odd-G cells high-risk,iid (same total),0.25,0.1,299,0.0285875,0.024,-16.02220681151979
+adversarial: odd-G cells high-risk,iid (same total),0.3,0.1,299,0.058010000000000006,0.0305,-14.651886492113492

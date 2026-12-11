@@ -1,0 +1,64 @@
+06:48:57 [start] completeness
+06:48:57 [done] completeness (0.0 s)
+06:48:57 [start] table1
+06:48:57 [done] table1 (0.0 s)
+06:48:57 [start] table2
+06:49:02 [done] table2 (5.1 s)
+06:49:02 [start] H1
+06:49:03 [done] H1 (0.7 s)
+06:49:03 [start] H2
+06:49:04 [done] H2 (1.7 s)
+06:49:04 [start] pillar1_mechanism
+06:49:05 [done] pillar1_mechanism (0.7 s)
+06:49:05 [start] oracle_gap
+06:49:06 [done] oracle_gap (0.4 s)
+06:49:06 [start] pillar2_table
+06:50:26 [done] pillar2_table (80.7 s)
+06:50:26 [start] primary
+06:50:30 [done] primary (3.9 s)
+06:50:30 [start] nested_bootstrap_primary
+06:51:30   bootstrap 500/500
+06:51:30 [done] nested_bootstrap_primary (59.9 s)
+06:51:30 [start] table3_ucb_frontier
+06:51:31 [done] table3_ucb_frontier (0.6 s)
+06:51:31 [start] H3
+06:51:31 [done] H3 (0.0 s)
+06:51:31 [start] H3b
+06:51:31 [done] H3b (0.4 s)
+06:51:31 [start] H4
+06:51:31 [done] H4 (0.0 s)
+06:51:31 [start] H5
+06:51:31 [done] H5 (0.0 s)
+06:51:31 [start] small_cell_pool
+06:51:31 [done] small_cell_pool (0.3 s)
+06:51:31 [start] H6
+06:51:38 H6 LOCO CT done
+06:51:45 H6 LOCO MRI done
+06:51:52 H6 LOCO XR+MG done
+06:51:58 H6 LOCO ENDO+DERM+FUNDUS+OCT done
+06:52:06 H6 LOCO PATH done
+06:52:13 H6 LOCO US done
+06:52:13 [done] H6 (41.5 s)
+06:52:13 [start] H6b
+06:52:20 [done] H6b (6.9 s)
+06:52:20 [start] H6c
+06:52:30 [done] H6c (10.1 s)
+06:52:30 [start] figure3
+06:52:30 [done] figure3 (0.1 s)
+06:52:30 [start] H7
+06:52:32 [done] H7 (2.1 s)
+06:52:32 [start] unanimously_wrong
+06:52:32 [done] unanimously_wrong (0.0 s)
+06:52:32 [start] weaker_guarantees
+06:52:34 [done] weaker_guarantees (2.0 s)
+06:52:34 [start] sensitivity
+06:54:07 [done] sensitivity (93.2 s)
+06:54:07 [start] secondary_grid
+06:54:36 [done] secondary_grid (28.8 s)
+06:54:36 [start] signal_quality
+06:54:50 [done] signal_quality (13.9 s)
+06:54:50 [start] what_it_would_take
+06:54:51 [done] what_it_would_take (1.5 s)
+06:54:51 [start] paper_map
+06:54:51 [done] paper_map (0.0 s)
+06:54:51 decisions written to results/sensitivity_medplib/h2_medplib-t05/decisions.json; 0 failed step(s)

@@ -1,0 +1,11 @@
+The corrected targets and derived tables in this directory (corrected_targets.csv,
+leakage_and_subsets.csv and build_log.txt) are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+They are derived from U-MRG-14K (MedReasoner, AAAI-26) and its source datasets
+(SA-Med2D-20M and BiomedParseData, CC BY-NC-SA 4.0; IMed-361M / IMIS-Bench, Apache-2.0).
+Attribute U-MRG-14K / MedReasoner and the source datasets when you use them.
+
+The scripts in this directory (build.py, correct_train_targets.py, test_release.py) are
+covered by the repository's MIT licence (../../LICENSE).

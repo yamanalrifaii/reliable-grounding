@@ -1,0 +1,2 @@
+a,b,full,full_ci_low,full_ci_high,clean,clean_ci_low,clean_ci_high,clean_w,clean_w_ci_low,clean_w_ci_high,sensitivity
+medreasoner-soft-7b/soft-full-k8,medplib-7b-2e/medplib-t05,23.217505196594562,20.882267705669324,25.498342525002247,30.654502377053205,27.81436984059717,33.416409941542994,28.775536647088206,24.84495633129955,32.265126887304845,hard_excluded

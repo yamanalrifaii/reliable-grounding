@@ -1,0 +1,32 @@
+# LISA-7B-v1 inference environment: Python 3.10, Linux, NVIDIA driver for CUDA 11.7 wheels.
+#
+# Pins from JIA-Lab-research/LISA@3cb2d4301f1af4691bd4f3938335ef06e76f155a requirements.txt,
+# reduced to what chat.py / model/ import. Dropped (inference never imports them): gradio,
+# fastapi, uvicorn, ray, openai, markdown2, pycocotools, shortuuid.
+# Pins marked "added" are not in upstream's file. They are transitive requirements chosen
+# from the transformers-4.31 era (July-August 2023):
+#   - accelerate is needed for low_cpu_mem_usage=True (peft 0.4.0 pulls it unpinned).
+#   - tokenizers, huggingface-hub and safetensors are transformers 4.31 dependencies.
+#
+#   python3.10 -m venv ~/envs/rg-lisa && . ~/envs/rg-lisa/bin/activate
+#   pip install -r inference/lisa/requirements.txt
+#   pip install --no-deps -e /path/to/reliable-grounding
+--extra-index-url https://download.pytorch.org/whl/cu117
+torch==1.13.1
+torchvision==0.14.1
+transformers==4.31.0
+peft==0.4.0
+einops==0.4.1
+numpy==1.24.2
+opencv_python==4.8.0.74
+Pillow==9.4.0
+scipy==1.11.2
+bitsandbytes==0.41.1            # only for --load-in-8bit / --load-in-4bit (chat.py options)
+sentencepiece==0.1.99           # upstream: unpinned
+packaging==23.1                 # upstream: unpinned
+tqdm==4.64.1
+Requests==2.31.0
+accelerate==0.21.0              # added
+tokenizers==0.13.3              # added
+huggingface-hub==0.16.4         # added
+safetensors==0.3.3              # added

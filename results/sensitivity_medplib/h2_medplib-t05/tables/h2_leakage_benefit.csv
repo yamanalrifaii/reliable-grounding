@@ -1,0 +1,4 @@
+model,role,clean_subset,estimate,ci_low,ci_high,n_leaked
+medreasoner-soft-7b/soft-full-k8,soft,clean_MedReasoner,-13.192917691672779,-17.299522084414757,-9.41017864841562,1055
+medreasoner-hard-7b/hard-full-k8,hard,clean_MedReasoner,-17.483447769755564,-21.77215174584238,-13.11530431520866,1055
+medplib-7b-2e/medplib-t05,medplib,clean_MedPLIB,-0.2811806422968814,-3.248832476897506,2.2621633706175466,931

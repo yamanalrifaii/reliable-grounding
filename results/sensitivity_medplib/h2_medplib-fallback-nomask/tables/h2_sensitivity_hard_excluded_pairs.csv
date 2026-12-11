@@ -1,0 +1,2 @@
+a,b,full,full_ci_low,full_ci_high,clean,clean_ci_low,clean_ci_high,clean_w,clean_w_ci_low,clean_w_ci_high,sensitivity
+medreasoner-soft-7b/soft-full-k8,medplib-7b-2e/medplib-fallback-nomask,36.21902849898407,33.66451642613145,38.5706434564399,44.269207288568886,41.54720158909193,47.01142892401387,41.50774589242528,38.26496036307022,44.829919003189424,hard_excluded

@@ -1,0 +1,64 @@
+20:58:50 [start] completeness
+20:58:50 [done] completeness (0.0 s)
+20:58:50 [start] table1
+20:58:50 [done] table1 (0.0 s)
+20:58:50 [start] table2
+20:58:55 [done] table2 (4.8 s)
+20:58:55 [start] H1
+20:58:55 [done] H1 (0.6 s)
+20:58:55 [start] H2
+20:58:57 [done] H2 (1.6 s)
+20:58:57 [start] pillar1_mechanism
+20:58:57 [done] pillar1_mechanism (0.6 s)
+20:58:57 [start] oracle_gap
+20:58:58 [done] oracle_gap (0.4 s)
+20:58:58 [start] pillar2_table
+21:00:14 [done] pillar2_table (76.1 s)
+21:00:14 [start] primary
+21:00:18 [done] primary (3.7 s)
+21:00:18 [start] nested_bootstrap_primary
+21:00:46   bootstrap 500/500
+21:00:46 [done] nested_bootstrap_primary (28.5 s)
+21:00:46 [start] table3_ucb_frontier
+21:00:47 [done] table3_ucb_frontier (0.7 s)
+21:00:47 [start] H3
+21:00:47 [done] H3 (0.0 s)
+21:00:47 [start] H3b
+21:00:47 [done] H3b (0.4 s)
+21:00:47 [start] H4
+21:00:47 [done] H4 (0.0 s)
+21:00:47 [start] H5
+21:00:47 [done] H5 (0.0 s)
+21:00:47 [start] small_cell_pool
+21:00:47 [done] small_cell_pool (0.3 s)
+21:00:47 [start] H6
+21:00:51 H6 LOCO CT done
+21:00:55 H6 LOCO MRI done
+21:00:59 H6 LOCO XR+MG done
+21:01:03 H6 LOCO ENDO+DERM+FUNDUS+OCT done
+21:01:07 H6 LOCO PATH done
+21:01:11 H6 LOCO US done
+21:01:11 [done] H6 (23.6 s)
+21:01:11 [start] H6b
+21:01:15 [done] H6b (3.8 s)
+21:01:15 [start] H6c
+21:01:21 [done] H6c (6.2 s)
+21:01:21 [start] figure3
+21:01:21 [done] figure3 (0.1 s)
+21:01:21 [start] H7
+21:01:23 [done] H7 (1.9 s)
+21:01:23 [start] unanimously_wrong
+21:01:23 [done] unanimously_wrong (0.0 s)
+21:01:23 [start] weaker_guarantees
+21:01:25 [done] weaker_guarantees (1.8 s)
+21:01:25 [start] sensitivity
+21:02:48 [done] sensitivity (83.4 s)
+21:02:48 [start] secondary_grid
+21:03:16 [done] secondary_grid (27.7 s)
+21:03:16 [start] signal_quality
+21:03:29 [done] signal_quality (13.5 s)
+21:03:29 [start] what_it_would_take
+21:03:31 [done] what_it_would_take (1.5 s)
+21:03:31 [start] paper_map
+21:03:31 [done] paper_map (0.0 s)
+21:03:31 decisions written to results/run_all_4models_prereg/decisions.json; 0 failed step(s)

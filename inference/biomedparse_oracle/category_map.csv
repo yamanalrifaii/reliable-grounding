@@ -1,0 +1,153 @@
+modality,category,source_dataset,source_family,group6,n_items,n_clean_BiomedParse,tier,bp_target,bp_site,bp_modality,pvalue_key_target_github,n_with_pvalue_github,note
+CT,COVID_19_infection,COVID19CT,BiomedParse,CT,45,45,exact,COVID-19 infection,lung,CT,CT-Chest/COVID-19 infection,45,
+CT,aorta,AMOS,BiomedParse,CT,7,7,exact,aorta,abdomen,CT,CT-Abdomen/aorta,7,
+CT,bladder,AMOS,BiomedParse,CT,2,2,exact,bladder,abdomen,CT,CT-Abdomen/bladder,2,
+CT,bladder,WORD,IMIS,CT,6,6,synonym,bladder,abdomen,CT,CT-Abdomen/bladder,6,
+CT,brain,SegRap2023,IMIS,CT,11,11,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,brainstem,SegRap2023,IMIS,CT,2,2,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,colon,WORD,IMIS,CT,44,44,none,,,,,0,no colon organ target (CT colon site has 'tumor' only)
+CT,colon_tumor,MSD_Colon,BiomedParse,CT,15,15,exact,tumor,colon,CT,,0,
+CT,duodenum,AMOS,BiomedParse,CT,3,3,exact,duodenum,abdomen,CT,CT-Abdomen/duodenum,3,
+CT,duodenum,WORD,IMIS,CT,7,7,synonym,duodenum,abdomen,CT,CT-Abdomen/duodenum,7,
+CT,esophagus,AMOS,BiomedParse,CT,3,3,exact,esophagus,abdomen,CT,CT-Abdomen/esophagus,3,
+CT,gallbladder,AMOS,BiomedParse,CT,2,2,exact,gallbladder,abdomen,CT,CT-Abdomen/gallbladder,2,
+CT,head_of_femur_left,WORD,IMIS,CT,8,8,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,head_of_femur_right,WORD,IMIS,CT,8,8,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,heart_ascending_aorta,MMWHS,IMIS,CT,19,19,none,,,,,0,no CT cardiac targets ('aorta' is the abdominal-CT aorta)
+CT,heart_left_atrium_blood_cavity,MMWHS,IMIS,CT,11,11,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,heart_left_ventricle_blood_cavity,MMWHS,IMIS,CT,16,16,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,heart_left_ventricular_myocardium,MMWHS,IMIS,CT,16,16,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,heart_right_atrium_blood_cavity,MMWHS,IMIS,CT,18,18,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,heart_right_ventricle_blood_cavity,MMWHS,IMIS,CT,20,20,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,hepatic_vessel,MSD_HepaticVessel,BiomedParse,CT,2,2,exact,vessel,liver,CT,,0,
+CT,intestine,WORD,IMIS,CT,58,58,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,intracranial_hemorrhage,Instance22,SA-Med2D,CT,20,20,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,kidney,AMOS,BiomedParse,CT,10,10,exact,kidney,abdomen,CT,CT-Abdomen/kidney,10,
+CT,kidney,KiTS,BiomedParse,CT,31,0,exact,kidney,abdomen,CT,CT-Abdomen/kidney,31,
+CT,kidney_left,AMOS,BiomedParse,CT,6,6,exact,left kidney,abdomen,CT,CT-Abdomen/left kidney,6,
+CT,kidney_left,WORD,IMIS,CT,9,9,synonym,left kidney,abdomen,CT,CT-Abdomen/left kidney,9,
+CT,kidney_right,AMOS,BiomedParse,CT,5,5,exact,right kidney,abdomen,CT,CT-Abdomen/right kidney,5,
+CT,kidney_right,WORD,IMIS,CT,8,8,synonym,right kidney,abdomen,CT,CT-Abdomen/right kidney,8,
+CT,larynx,SegRap2023,IMIS,CT,5,5,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,larynx_glottic,SegRap2023,IMIS,CT,2,2,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,lesion,autoPET,SA-Med2D,CT,46,46,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,liver,AMOS,BiomedParse,CT,14,14,exact,liver,abdomen|liver,CT,CT-Abdomen/liver|CT-Abdomen/liver (non abdomen window),14,p-value key assumed: CT_liver images (liver window) -> CT-Abdomen 'liver (non abdomen window)'
+CT,liver,CRLM,IMIS,CT,20,20,synonym,liver,abdomen,CT,CT-Abdomen/liver,20,
+CT,liver,HCC-TACE,IMIS,CT,22,22,synonym,liver,abdomen,CT,CT-Abdomen/liver,22,
+CT,liver,MSD_Liver,BiomedParse,CT,24,24,exact,liver,liver,CT,CT-Abdomen/liver (non abdomen window),24,p-value key assumed: CT_liver images (liver window) -> CT-Abdomen 'liver (non abdomen window)'
+CT,liver,WORD,IMIS,CT,11,11,synonym,liver,abdomen,CT,CT-Abdomen/liver,11,
+CT,liver_tumor,CRLM,IMIS,CT,3,3,synonym,tumor,liver,CT,,0,
+CT,liver_tumor,HCC-TACE,IMIS,CT,8,8,synonym,tumor,liver,CT,,0,
+CT,liver_tumor,MSD_HepaticVessel,BiomedParse,CT,8,8,exact,tumor,liver,CT,,0,
+CT,lung_vessel,VESSEL2012,SA-Med2D,CT,34,34,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,mandible_left,SegRap2023,IMIS,CT,8,8,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,mandible_right,SegRap2023,IMIS,CT,8,8,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,oral_cavity,SegRap2023,IMIS,CT,8,8,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,pancreas,AMOS,BiomedParse,CT,4,4,exact,pancreas,abdomen,CT,CT-Abdomen/pancreas,4,
+CT,pancreas,MSD_Pancreas,BiomedParse,CT,22,22,exact,pancreas,pancreas,CT,,0,
+CT,pancreas,WORD,IMIS,CT,4,4,synonym,pancreas,abdomen,CT,CT-Abdomen/pancreas,4,
+CT,parotid_left,SegRap2023,IMIS,CT,3,3,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,parotid_right,SegRap2023,IMIS,CT,4,4,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,postcava,AMOS,BiomedParse,CT,7,7,exact,postcava,abdomen,CT,CT-Abdomen/postcava,7,
+CT,pulmonary_artery,MMWHS,IMIS,CT,27,27,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,rectum,WORD,IMIS,CT,7,7,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,spleen,AMOS,BiomedParse,CT,7,7,exact,spleen,abdomen,CT,CT-Abdomen/spleen,7,
+CT,spleen,MSD_Spleen,BiomedParse,CT,20,20,exact,spleen,abdomen,CT,CT-Abdomen/spleen,20,
+CT,spleen,WORD,IMIS,CT,3,3,synonym,spleen,abdomen,CT,CT-Abdomen/spleen,3,
+CT,stomach,AMOS,BiomedParse,CT,6,6,exact,stomach,abdomen,CT,CT-Abdomen/stomach,6,
+CT,stomach,WORD,IMIS,CT,5,5,synonym,stomach,abdomen,CT,CT-Abdomen/stomach,5,
+CT,temporal_lobe_left,SegRap2023,IMIS,CT,7,7,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,temporal_lobe_right,SegRap2023,IMIS,CT,7,7,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,trachea,SegRap2023,IMIS,CT,6,6,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+CT,tumor,KiTS,BiomedParse,CT,5,0,exact,tumor,abdomen,CT,,0,
+CT,tumor,MSD_Liver,BiomedParse,CT,7,7,exact,tumor,liver,CT,,0,
+CT,tumor,MSD_Lung,BiomedParse,CT,12,12,exact,tumor,lung,CT,CT-Chest/tumor,12,
+CT,tumor,MSD_Pancreas,BiomedParse,CT,8,8,exact,tumor,pancreas,CT,,0,
+Dermoscopy,melanoma,PH2,PH2,ENDO+DERM+FUNDUS+OCT,3,3,synonym,melanoma,skin,dermoscopy,Dermoscopy/melanoma,3,
+Dermoscopy,melanoma,UWaterlooSkin,BiomedParse,ENDO+DERM+FUNDUS+OCT,11,11,exact,melanoma,skin,dermoscopy,Dermoscopy/melanoma,11,
+Dermoscopy,skin_lesion,ISIC,BiomedParse,ENDO+DERM+FUNDUS+OCT,20,0,exact,lesion,skin,dermoscopy,Dermoscopy/lesion,20,
+Dermoscopy,skin_lesion,PH2,PH2,ENDO+DERM+FUNDUS+OCT,17,17,synonym,lesion,skin,dermoscopy,Dermoscopy/lesion,17,
+Digital Mammography,breast_lesion,CDD-CESM,BiomedParse,XR+MG,23,23,exact,lesion,breast,mammography,,0,
+Endoscopy,bipolar_forceps,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,12,12,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,clip_applier,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,11,11,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,large_needle_driver,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,40,40,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,monopolar_curved_scissors,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,4,4,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,neoplastic_polyp,NeoPolyp,BiomedParse,ENDO+DERM+FUNDUS+OCT,14,14,exact,neoplastic polyp,colon,endoscope,Endoscopy/neoplastic polyp,14,
+Endoscopy,non_neoplastic_polyp,NeoPolyp,BiomedParse,ENDO+DERM+FUNDUS+OCT,7,7,exact,non-neoplastic polyp,colon,endoscope,Endoscopy/non-neoplastic polyp,7,
+Endoscopy,polyp,CVC-ClinicDB,IMIS,ENDO+DERM+FUNDUS+OCT,20,20,synonym,polyp,,endoscope,Endoscopy/polyp,20,
+Endoscopy,polyp,Kvasir-SEG,SA-Med2D,ENDO+DERM+FUNDUS+OCT,22,22,synonym,polyp,,endoscope,Endoscopy/polyp,22,
+Endoscopy,polyp,PolypGen,BiomedParse,ENDO+DERM+FUNDUS+OCT,22,0,exact,polyp,,endoscope,Endoscopy/polyp,22,
+Endoscopy,prograsp_forceps,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,33,33,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,suction_instrument,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,9,9,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Endoscopy,ultrasound_probe,EndoVis-seq,EndoVis,ENDO+DERM+FUNDUS+OCT,1,1,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+Fundus,optic_cup,G1020,BiomedParse,ENDO+DERM+FUNDUS+OCT,15,0,exact,optic cup,retinal,fundus,Fundus/optic cup,15,
+Fundus,optic_cup,REFUGE,BiomedParse,ENDO+DERM+FUNDUS+OCT,20,20,exact,optic cup,retinal,fundus,Fundus/optic cup,20,
+Fundus,optic_disc,G1020,BiomedParse,ENDO+DERM+FUNDUS+OCT,20,0,exact,optic disc,retinal,fundus,Fundus/optic disc,20,
+Fundus,optic_disc,REFUGE,BiomedParse,ENDO+DERM+FUNDUS+OCT,20,20,exact,optic disc,retinal,fundus,Fundus/optic disc,20,
+Fundus,retinal_vessel,DRIVE,BiomedParse,ENDO+DERM+FUNDUS+OCT,9,9,exact,retinal vessel,retinal,fundus,,0,
+MRI,anterior_hippocampus,MSD_Hippocampus,BiomedParse,MRI,10,10,exact,anterior hippocampus,brain,MRI,,0,
+MRI,aorta,AMOS,BiomedParse,MRI,18,18,exact,aorta,abdomen,MRI,MRI-Abdomen/aorta,18,
+MRI,duodenum,AMOS,BiomedParse,MRI,10,10,exact,duodenum,abdomen,MRI,MRI-Abdomen/duodenum,10,
+MRI,edema,MSD_BrainTumour,BiomedParse,MRI,15,15,exact,edema,brain,MRI-FLAIR,MRI-FLAIR-Brain/edema,15,
+MRI,enhancing_tumor,MSD_BrainTumour,BiomedParse,MRI,9,9,exact,enhancing tumor,brain,MRI-T1-Gd,MRI-T1-Gd-Brain/enhancing tumor,9,
+MRI,gallbladder,AMOS,BiomedParse,MRI,4,4,exact,gallbladder,abdomen,MRI,MRI-Abdomen/gallbladder,4,
+MRI,heart_left_atrium,MSD_Heart,BiomedParse,MRI,19,19,exact,left heart atrium,heart,MRI,,0,
+MRI,heart_left_ventricular_myocardium,MnM2,IMIS,MRI,21,21,synonym,myocardium,heart,MRI,MRI-Cardiac/myocardium,21,
+MRI,heart_right_ventricle,ACDC,BiomedParse,MRI,35,35,exact,right heart ventricle,heart,MRI,MRI-Cardiac/right heart ventricle,35,
+MRI,heart_right_ventricle,MnM1,BiomedParse,MRI,13,0,exact,right heart ventricle,heart,MRI,MRI-Cardiac/right heart ventricle,13,
+MRI,heart_ventricle_left,ACDC,BiomedParse,MRI,39,39,exact,left heart ventricle,heart,MRI,MRI-Cardiac/left heart ventricle,39,
+MRI,heart_ventricle_left,MnM1,BiomedParse,MRI,18,0,exact,left heart ventricle,heart,MRI,MRI-Cardiac/left heart ventricle,18,
+MRI,heart_ventricle_left,MnM2,IMIS,MRI,20,20,synonym,left heart ventricle,heart,MRI,MRI-Cardiac/left heart ventricle,20,
+MRI,heart_ventricle_right,MnM2,IMIS,MRI,19,19,synonym,right heart ventricle,heart,MRI,MRI-Cardiac/right heart ventricle,19,
+MRI,ischemic_stroke_lesion,ISLES2022,SA-Med2D,MRI,21,21,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+MRI,kidney,AMOS,BiomedParse,MRI,22,22,exact,kidney,abdomen,MRI,MRI-Abdomen/kidney,22,
+MRI,kidney_left,AMOS,BiomedParse,MRI,13,13,exact,left kidney,abdomen,MRI,MRI-Abdomen/left kidney,13,
+MRI,kidney_left,CHAOS,IMIS,MRI,8,8,synonym,left kidney,abdomen,MRI,MRI-Abdomen/left kidney,8,
+MRI,kidney_right,AMOS,BiomedParse,MRI,13,13,exact,right kidney,abdomen,MRI,MRI-Abdomen/right kidney,13,
+MRI,kidney_right,CHAOS,IMIS,MRI,9,9,synonym,right kidney,abdomen,MRI,MRI-Abdomen/right kidney,9,
+MRI,liver,AMOS,BiomedParse,MRI,20,20,exact,liver,abdomen,MRI,MRI-Abdomen/liver,20,
+MRI,liver,CHAOS,IMIS,MRI,22,22,synonym,liver,abdomen,MRI,MRI-Abdomen/liver,22,
+MRI,lower_grade_glioma,LGG,BiomedParse,MRI,23,23,exact,lower-grade glioma,brain,MRI-FLAIR,,0,
+MRI,matter_tracts,Brain_PTM,SA-Med2D,MRI,21,21,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+MRI,multiple_sclerosis_lesion,LongitudinalMultipleSclerosisLesionSegmentation,SA-Med2D,MRI,30,30,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+MRI,myocardium,ACDC,BiomedParse,MRI,40,40,exact,myocardium,heart,MRI,MRI-Cardiac/myocardium,40,
+MRI,myocardium,MnM1,BiomedParse,MRI,20,0,exact,myocardium,heart,MRI,MRI-Cardiac/myocardium,20,
+MRI,non_enhancing_tumor,MSD_BrainTumour,BiomedParse,MRI,3,3,exact,non-enhancing tumor,brain,MRI-T1-Gd,MRI-T1-Gd-Brain/non-enhancing tumor,3,
+MRI,pancreas,AMOS,BiomedParse,MRI,8,8,exact,pancreas,abdomen,MRI,MRI-Abdomen/pancreas,8,
+MRI,postcava,AMOS,BiomedParse,MRI,7,7,exact,postcava,abdomen,MRI,MRI-Abdomen/postcava,7,
+MRI,posterior_hippocampus,MSD_Hippocampus,BiomedParse,MRI,18,18,exact,posterior hippocampus,brain,MRI,,0,
+MRI,prostate_cancer,picai_baseline,SA-Med2D,MRI,20,20,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+MRI,prostate_peripheral_zone,MSD_Prostate,BiomedParse,MRI,13,13,exact,prostate peripheral zone,prostate,MRI-ADC|MRI-T2,,0,
+MRI,prostate_transitional_zone,MSD_Prostate,BiomedParse,MRI,20,20,exact,prostate transitional zone,prostate,MRI-ADC|MRI-T2,,0,
+MRI,spleen,AMOS,BiomedParse,MRI,11,11,exact,spleen,abdomen,MRI,MRI-Abdomen/spleen,11,
+MRI,spleen,CHAOS,IMIS,MRI,12,12,synonym,spleen,abdomen,MRI,MRI-Abdomen/spleen,12,
+MRI,stomach,AMOS,BiomedParse,MRI,12,12,exact,stomach,abdomen,MRI,MRI-Abdomen/stomach,12,
+MRI,tumor_core,MSD_BrainTumour,BiomedParse,MRI,15,15,exact,tumor core,brain,MRI-FLAIR|MRI-T1-Gd,MRI-FLAIR-Brain/tumor core|MRI-T1-Gd-Brain/tumor core,15,
+MRI,vestibular_schwannoma,CrossMoDA22,SA-Med2D,MRI,20,20,none,,,,,0,no BiomedParse v1 target for this structure in this modality
+MRI,whole_tumor,MSD_BrainTumour,BiomedParse,MRI,10,10,exact,whole tumor,brain,MRI-FLAIR,MRI-FLAIR-Brain/whole tumor,10,
+OCT,edema,OCT-CME,BiomedParse,ENDO+DERM+FUNDUS+OCT,17,17,exact,edema,retinal,OCT,OCT/edema,17,
+Pathology,connective_tissue_cells,PanNuke,BiomedParse,PATH,40,40,exact,connective tissue cells,breast|cervix|colon|liver|skin|thyroid,pathology,Pathology/connective tissue cells,40,
+Pathology,epithelial_cells,PanNuke,BiomedParse,PATH,9,9,exact,epithelial cells,breast|colon,pathology,Pathology/epithelial cells,9,
+Pathology,glandular_structure,GlaS,BiomedParse,PATH,59,59,exact,glandular structure,colon,pathology,,0,
+Pathology,inflammatory_cells,PanNuke,BiomedParse,PATH,22,22,exact,inflammatory cells,breast|cervix|colon|liver|skin,pathology,Pathology/inflammatory cells,22,
+Pathology,neoplastic_cells,PanNuke,BiomedParse,PATH,35,35,exact,neoplastic cells,breast|liver|ovarian|skin,pathology,Pathology/neoplastic cells,35,
+Pathology,prostate_cancer,PathTile,other,PATH,1,1,none,,,,,0,no prostate-cancer pathology target
+Ultrasound,benign_tumor,BUSI,BiomedParse,US,15,15,exact,benign tumor,breast,ultrasound,,0,
+Ultrasound,breast_tumor,IMIS-US3D(DATA_),IMIS,US,24,24,none,,,,,0,BiomedParse's breast-ultrasound targets are 'benign tumor' / 'malignant tumor' (BUSI); the class is not given
+Ultrasound,fetal_head,FH-PS-AOP,BiomedParse,US,20,20,exact,fetal head,transperineal,ultrasound,,0,
+Ultrasound,heart_left_atrium,CAMUS,BiomedParse,US,20,20,exact,left heart atrium,heart,ultrasound,Ultrasound-Cardiac/left heart atrium,20,
+Ultrasound,heart_ventricle_left,CAMUS,BiomedParse,US,20,20,exact,left heart ventricle,heart,ultrasound,Ultrasound-Cardiac/left heart ventricle,20,
+Ultrasound,liver,LiverUS,BiomedParse,US,9,9,exact,liver,abdomen,ultrasound,,0,
+Ultrasound,malignant_tumor,BUSI,BiomedParse,US,5,5,exact,malignant tumor,breast,ultrasound,,0,
+Ultrasound,pubic_symphysis,FH-PS-AOP,BiomedParse,US,20,20,exact,public symphysis,transperineal,ultrasound,,0,
+X-ray,COVID_19_infection,BIMCV-COVID19,BiomedParse,XR+MG,38,0,exact,COVID-19 infection,chest,X-Ray,,0,
+X-ray,COVID_19_infection,COVID-QU-Ex,BiomedParse,XR+MG,26,26,exact,COVID-19 infection,chest,X-Ray,,0,
+X-ray,left_lung,COVID-QU-Ex,BiomedParse,XR+MG,20,20,exact,left lung,chest,X-Ray,X-Ray-Chest/left lung,20,
+X-ray,left_lung,COVID19-Radiography,BiomedParse,XR+MG,40,40,exact,left lung,chest,X-Ray,X-Ray-Chest/left lung,40,
+X-ray,left_lung,ShenzhenCXR,BiomedParse,XR+MG,20,20,exact,left lung,chest,X-Ray,X-Ray-Chest/left lung,20,
+X-ray,lung_opacity,COVID19-Radiography,BiomedParse,XR+MG,41,41,exact,lung opacity,chest,X-Ray,,0,
+X-ray,pneumothorax,SIIM-PTX,BiomedParse,XR+MG,21,21,exact,pneumothorax,chest,X-Ray,,0,
+X-ray,right_lung,COVID-QU-Ex,BiomedParse,XR+MG,20,20,exact,right lung,chest,X-Ray,X-Ray-Chest/right lung,20,
+X-ray,right_lung,COVID19-Radiography,BiomedParse,XR+MG,40,40,exact,right lung,chest,X-Ray,X-Ray-Chest/right lung,40,
+X-ray,right_lung,ShenzhenCXR,BiomedParse,XR+MG,20,20,exact,right lung,chest,X-Ray,X-Ray-Chest/right lung,20,
+X-ray,viral_pneumonia,COVID19-Radiography,BiomedParse,XR+MG,40,40,exact,viral pneumonia,chest,X-Ray,,0,

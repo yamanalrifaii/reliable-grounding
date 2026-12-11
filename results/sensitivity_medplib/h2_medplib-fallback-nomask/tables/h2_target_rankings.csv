@@ -1,0 +1,9 @@
+model,subset,ranked,iou_corrected,iou_released,pdice_corrected,pdice_released,rank_iou_corrected,rank_iou_released,rank_pdice_corrected,rank_pdice_released
+medreasoner-soft-7b/soft-full-k8,full,True,31.648895153411804,32.06152254362431,25.405924269308482,26.055081897893917,1.0,1.0,1.0,1.0
+medreasoner-hard-7b/hard-full-k8,full,True,28.987658111176874,31.28763317461501,22.401452660089348,23.69299704146291,2.0,2.0,2.0,2.0
+medplib-7b-2e/medplib-fallback-nomask,full,True,1.0833273601830329,0.8506347191646436,,,3.0,3.0,,
+medsam2-oracle-box/oracle-box-full,full,False,98.73175267159468,73.15286706546775,,,,,,
+medreasoner-soft-7b/soft-full-k8,clean_shared_strict,True,42.077395920497615,40.73419649521916,33.446310707898945,32.4075271384641,1.0,1.0,1.0,1.0
+medreasoner-hard-7b/hard-full-k8,clean_shared_strict,True,39.658332060564305,38.73918367054378,29.244845753178545,28.87671864184212,2.0,2.0,2.0,2.0
+medplib-7b-2e/medplib-fallback-nomask,clean_shared_strict,True,1.2754521866419093,1.1499079716732945,,,3.0,3.0,,
+medsam2-oracle-box/oracle-box-full,clean_shared_strict,False,98.70998707029842,88.3037297264129,,,,,,

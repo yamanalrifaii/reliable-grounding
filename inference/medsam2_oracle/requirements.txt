@@ -1,0 +1,14 @@
+# Environment for inference/medsam2_oracle: Python 3.10, linux-64, NVIDIA driver for CUDA 12.4+.
+# The MedReasoner environment (inference/medreasoner/requirements.txt) already satisfies this; this file is the
+# minimal subset if you want MedSAM2 alone. Versions match that environment so masks are produced by the same stack.
+# Install:  pip install -r inference/medsam2_oracle/requirements.txt
+torch==2.6.0
+torchvision==0.21.0
+numpy==1.26.4
+pillow==10.4.0
+hydra-core==1.3.2
+omegaconf==2.3.0
+iopath==0.1.10
+tqdm==4.67.1
+# Only needed if the PNG image cache is not pre-filled on another machine (inference.common.images)
+pyarrow==17.0.0

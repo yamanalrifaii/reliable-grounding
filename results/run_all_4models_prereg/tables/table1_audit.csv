@@ -1,0 +1,17 @@
+kind,name,package_items,package_groups,rule_v_items,rule_v_groups,rule_v_n_cal
+subset,full,2480,987,2480,968,483.0
+subset,MedReasoner_trainvol_removed,1743,751,1721,729,363.0
+subset,clean_MedReasoner,1447,623,1425,601,299.0
+subset,clean_MedPLIB,1554,679,1549,674,335.0
+subset,clean_BiomedParse,2278,880,2278,861,429.0
+subset,clean_shared_strict,774,349,769,344,170.0
+subset,mis_scaled,647,187,647,168,82.0
+subset,clean_MedReasoner_novideo,1382,564,1362,544,271.0
+subset,clean_shared_strict_novideo,751,327,746,322,159.0
+flag,umrg_train_same_volume,737,236,759,239,
+flag,mecovqa_same_volume,926,308,931,294,
+flag,mecovqa_exact_image,128,101,128,87,
+flag,mecovqa_grounding_volume,538,139,538,139,
+flag,lingshu_source_dataset,296,128,296,128,
+flag,unibiomed_dataset_exposed,260,82,260,82,
+flag,biomedparse_split_unverified,202,107,202,107,

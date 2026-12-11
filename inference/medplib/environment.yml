@@ -1,0 +1,52 @@
+# MedPLIB-7b-2e inference environment (Linux, NVIDIA driver for CUDA 11.8 wheels).
+#
+# Exact pins copied from ShawnHuang497/MedPLIB@5ab54bcd72140a5e4aade727d713a46760da49e7
+# requirements.txt, reduced to what the inference path imports (model/, datasets/,
+# utils/, model/eval/vqa_infer.py). Dropped from upstream's 140 pins because inference
+# never imports them: vllm, sglang, ray, gradio, anthropic, openai, wandb, cupy, mpi4py,
+# outlines and the web-server stack. pyarrow is not needed when the image cache is
+# pre-filled on the Mac (see README).
+#
+#   conda env create -f inference/medplib/environment.yml
+#   conda activate rg-medplib
+#   pip install --no-deps -e /path/to/reliable-grounding
+name: rg-medplib
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - torch==2.1.2+cu118
+      - torchvision==0.16.2+cu118
+      - triton==2.1.0
+      - transformers==4.31.0
+      - tokenizers==0.13.3
+      - sentencepiece==0.1.99
+      - safetensors==0.4.2
+      - huggingface-hub==0.21.4
+      - accelerate==0.26.1
+      - deepspeed==0.13.1
+      - peft==0.10.0
+      - bitsandbytes==0.43.0          # only for the experimental --load-8bit / --load-4bit path
+      - pydantic==2.6.4
+      - hjson==3.1.0
+      - py-cpuinfo==9.0.0
+      - pynvml==11.5.0
+      - psutil==5.9.8
+      - packaging==24.0
+      - einops==0.6.1
+      - einops-exts==0.0.4
+      - timm==0.6.13
+      - opencv-python==4.9.0.80
+      - numpy==1.26.4
+      - pillow==10.2.0
+      - scipy==1.12.0
+      - shortuuid==1.0.13
+      - tqdm==4.66.2
+      - tensorboard==2.16.2          # vqa_infer.py imports SummaryWriter at module level
+      - protobuf==4.25.3
+      - regex==2023.12.25
+      - requests==2.31.0
+      - PyYAML==6.0.1

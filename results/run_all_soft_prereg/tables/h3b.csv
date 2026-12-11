@@ -1,0 +1,4 @@
+arm,B,certified_frac,true_coverage_mean,true_risk_mean,violation_rate,start_coverage,violation_mc_se,bound,within_bound,n_cal,n_volumes,mode,alpha,used_for_decision
+one_per_volume,1000,0.336,0.09009551448793372,0.2134818619741503,0.029,0.04,0.005306505441436953,0.12846049894151543,True,299,601,ltt,0.3,True
+all_items_iid,1000,0.243,0.021243804487247886,0.16364612014336896,0.0,0.04,0.0,0.12846049894151543,True,299,601,ltt,0.3,True
+all_items_iid_own_start,1000,0.335,0.016323694432099963,0.10882770493972302,0.0,0.02,0.0,0.12846049894151543,True,299,601,ltt,0.3,False

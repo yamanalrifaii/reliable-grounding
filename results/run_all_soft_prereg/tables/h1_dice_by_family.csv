@@ -1,0 +1,3 @@
+source_family,mis_scaled,n_items,mean_dice
+IMIS,False,68,0.38329908903320126
+IMIS,True,516,0.141074306127312

@@ -1,0 +1,2 @@
+model,role,n_items,n_correct,auroc,ci_low,ci_high,diff_primary_minus_model,diff_ci_low,diff_ci_high,p_value,p_holm,reject
+medreasoner-soft-7b/soft-full-k8,primary,769,382,0.7131309441671063,0.6755058644993489,0.752349774012849,,,,,,False

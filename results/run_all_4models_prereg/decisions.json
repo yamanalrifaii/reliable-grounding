@@ -1,0 +1,525 @@
+{
+  "plan": "docs/analysis_plan.md v1.0 (frozen)",
+  "config": {
+    "R": 200,
+    "B_outer": 500,
+    "R_inner": 50,
+    "B": 2000,
+    "B_h3b": 1000,
+    "w2_reps": 500,
+    "w3_reps": null,
+    "seed": 20261104,
+    "include_citrus": false,
+    "secondary_grid": true,
+    "quick": false,
+    "workers": 6
+  },
+  "pre_registered_sizes": true,
+  "size_deviations": {},
+  "notes": [
+    "Table 1 colour rows not generated: no colour run and no restorable column in items.jsonl (Sec. 2.7)",
+    "H2 sensitivity 'MedPLIB threshold 0.5 / fallback as no mask' needs the alternative MedPLIB masks scored; not computed by run_all",
+    "medreasoner-soft-7b/soft-full-k8: S_pace undefined for 2 item(s) (parse_failed: 2)",
+    "medreasoner-hard-7b/hard-full-k8: S_pace undefined for 2 item(s) (parse_failed: 2)"
+  ],
+  "runs": [
+    {
+      "model": "medreasoner-soft-7b",
+      "run_id": "soft-full-k8",
+      "role": "soft",
+      "image_variant": "released-grey",
+      "run_dir": "runs/medreasoner-soft-7b/soft-full-k8"
+    },
+    {
+      "model": "medreasoner-hard-7b",
+      "run_id": "hard-full-k8",
+      "role": "hard",
+      "image_variant": "released-grey",
+      "run_dir": "runs/medreasoner-hard-7b/hard-full-k8"
+    },
+    {
+      "model": "medplib-7b-2e",
+      "run_id": "medplib-greedy-full",
+      "role": "medplib",
+      "image_variant": "released-grey",
+      "run_dir": "runs/medplib-7b-2e/medplib-greedy-full"
+    },
+    {
+      "model": "medsam2-oracle-box",
+      "run_id": "oracle-box-full",
+      "role": "oracle",
+      "image_variant": "released-grey",
+      "run_dir": "runs/medsam2-oracle-box/oracle-box-full"
+    }
+  ],
+  "completeness": {
+    "medreasoner-soft-7b/soft-full-k8": {
+      "role": "soft",
+      "n_items": 2480,
+      "n_missing": 0,
+      "missing_expected": false,
+      "first_missing": []
+    },
+    "medreasoner-hard-7b/hard-full-k8": {
+      "role": "hard",
+      "n_items": 2480,
+      "n_missing": 0,
+      "missing_expected": false,
+      "first_missing": []
+    },
+    "medplib-7b-2e/medplib-greedy-full": {
+      "role": "medplib",
+      "n_items": 2480,
+      "n_missing": 0,
+      "missing_expected": false,
+      "first_missing": []
+    },
+    "medsam2-oracle-box/oracle-box-full": {
+      "role": "oracle",
+      "n_items": 2480,
+      "n_missing": 0,
+      "missing_expected": false,
+      "first_missing": []
+    }
+  },
+  "H1": {
+    "decision": "reproduces_training_targets_only",
+    "strata": {
+      "clean": {
+        "n_items": 117,
+        "n_groups": 59,
+        "n_axes": 234,
+        "n_axes_dropped": 0,
+        "beta": 0.48598966656996706,
+        "ci_low": 0.16193846391094469,
+        "ci_high": 0.692608635997061
+      },
+      "leaked": {
+        "n_items": 530,
+        "n_groups": 109,
+        "n_axes": 1056,
+        "n_axes_dropped": 4,
+        "beta": 0.7144838151062658,
+        "ci_low": 0.6043775565081724,
+        "ci_high": 0.777024043696731
+      },
+      "pooled": {
+        "n_items": 647,
+        "n_groups": 168,
+        "n_axes": 1290,
+        "n_axes_dropped": 4,
+        "beta": 0.6882316719550021,
+        "ci_low": 0.5833457253377492,
+        "ci_high": 0.7479476946843454
+      }
+    },
+    "items_without_box": 2,
+    "B": 2000
+  },
+  "H2": {
+    "decision": "erratum",
+    "a_reversal_raw": [],
+    "a_reversal_both": [],
+    "b_gap_raw": false,
+    "b_gap_within_cell": false,
+    "b_gap_both": false,
+    "gap_threshold": 9.064845698853652,
+    "primary_leads_on_full": true,
+    "kendall_tau_b_full_vs_clean": 1.0,
+    "kendall_tau_b_full_vs_clean_w": 1.0,
+    "lead": {
+      "lead_full": 18.129691397707305,
+      "lead_clean": 24.98290620920104,
+      "lead_clean_w": 23.47278802371226,
+      "dlead": 6.853214811493736,
+      "dlead_ci_low": 4.032991501338508,
+      "dlead_ci_high": 9.712969152264833,
+      "dlead_w": 5.343096626004954,
+      "dlead_w_ci_low": 1.1911068240189964,
+      "dlead_w_ci_high": 8.864021144324784,
+      "lead_full_ci": [
+        15.819116613291385,
+        20.462447502280988
+      ],
+      "lead_clean_ci": [
+        22.02930792823505,
+        27.681263701397004
+      ]
+    },
+    "subset": "clean_shared_strict",
+    "models": [
+      "medreasoner-soft-7b/soft-full-k8",
+      "medreasoner-hard-7b/hard-full-k8",
+      "medplib-7b-2e/medplib-greedy-full"
+    ],
+    "primary": "medreasoner-soft-7b/soft-full-k8",
+    "composition": {
+      "CT": 0.3241935483870968,
+      "MRI": 0.2745967741935484,
+      "XR+MG": 0.1407258064516129,
+      "ENDO+DERM+FUNDUS+OCT": 0.13991935483870968,
+      "PATH": 0.06693548387096775,
+      "US": 0.053629032258064514
+    },
+    "B": 2000,
+    "n_items_full": 2480,
+    "n_items_clean": 769,
+    "sensitivity": {
+      "audit_grouping": {
+        "decision": "erratum",
+        "subset": "clean_shared_strict",
+        "n_items_clean": 774
+      },
+      "S_video": {
+        "decision": "erratum",
+        "subset": "clean_shared_strict_novideo",
+        "n_items_clean": 746
+      },
+      "inferred_shared_clean": {
+        "decision": "erratum",
+        "subset": "clean_shared_inferred",
+        "n_items_clean": 933
+      },
+      "medreasoner_own_clean": {
+        "decision": "erratum",
+        "subset": "clean_MedReasoner",
+        "n_items_clean": 1425
+      },
+      "hard_excluded": {
+        "decision": "erratum",
+        "subset": "clean_shared_strict",
+        "n_items_clean": 769
+      }
+    }
+  },
+  "signals_available": [
+    "S_agree",
+    "S_conf",
+    "S_ent",
+    "S_pace",
+    "S_iou",
+    "S_sdc",
+    "S_pace_norm",
+    "S_pairwise",
+    "S_box",
+    "S_prompt",
+    "S_reason_ent",
+    "S_in_image"
+  ],
+  "signals_unavailable": [],
+  "primary": {
+    "signal": "S_agree",
+    "population": "clean_MedReasoner",
+    "tau": 0.5,
+    "alpha": 0.2,
+    "delta": 0.1,
+    "R": 200,
+    "n_items": 1425,
+    "n_volumes": 601,
+    "n_cal": 299,
+    "C_bar": 0.009260536963194533,
+    "f_plus": 0.095,
+    "risk_answered_mean": 0.18662704583655634,
+    "v_hat": 0.045,
+    "C_bar_by_alpha": {
+      "0.2": 0.009260536963194533,
+      "0.25": 0.02535214922784859,
+      "0.3": 0.0795501768577385
+    },
+    "other_signals_at_primary": {
+      "S_conf": {
+        "C_bar": 0.0003519199863256726,
+        "f_plus": 0.005
+      },
+      "S_ent": {
+        "C_bar": 0.0,
+        "f_plus": 0.0
+      },
+      "S_pace": {
+        "C_bar": 0.0,
+        "f_plus": 0.0
+      },
+      "S_iou": {
+        "C_bar": 0.0,
+        "f_plus": 0.0
+      }
+    },
+    "delta5_rerun": {},
+    "C_bar_ci": [
+      0.0014193664349001444,
+      0.053543484659472895
+    ]
+  },
+  "branch": "C",
+  "decision_tree": {
+    "branch": "C",
+    "framing": "current medical reasoning grounders cannot be certified at clinically useful levels with the data available - here is what it would take",
+    "other_signals_in_A": [],
+    "selected_signal": null,
+    "selected_branch_delta5": null,
+    "framing_branch": "C"
+  },
+  "operating_point": {
+    "kind": "ltt",
+    "alpha": 0.3,
+    "coverage": null,
+    "cbar": 0.0795501768577385
+  },
+  "key_secondary": {
+    "U_0.20_mean": 0.3619601683740099,
+    "U_0.20_ci": [
+      0.2998151207146549,
+      0.42239391234963675
+    ]
+  },
+  "frontier": {
+    "tau=0.1,alpha=0.1": 0.0,
+    "tau=0.1,alpha=0.2": 0.0045000000000000005,
+    "tau=0.1,alpha=0.3": 0.5774999999999989,
+    "tau=0.1,alpha=0.4": 0.985,
+    "tau=0.3,alpha=0.1": 0.0,
+    "tau=0.3,alpha=0.2": 0.0005,
+    "tau=0.3,alpha=0.3": 0.21750000000000008,
+    "tau=0.3,alpha=0.4": 0.7594999999999996,
+    "tau=0.5,alpha=0.1": 0.0,
+    "tau=0.5,alpha=0.2": 0.0005,
+    "tau=0.5,alpha=0.3": 0.019,
+    "tau=0.5,alpha=0.4": 0.4747499999999993,
+    "tau=0.7,alpha=0.1": 0.0,
+    "tau=0.7,alpha=0.2": 0.0005,
+    "tau=0.7,alpha=0.3": 0.00125,
+    "tau=0.7,alpha=0.4": 0.07050000000000002
+  },
+  "figure2": "fig2_frontier.png",
+  "H3": {
+    "operating_point": {
+      "kind": "ltt",
+      "alpha": 0.3,
+      "coverage": null,
+      "cbar": 0.0795501768577385
+    },
+    "signal": "S_agree",
+    "v_hat": 0.04,
+    "mean_risk_answered": 0.22593196753174072,
+    "alpha": 0.3,
+    "R": 200,
+    "decision": "valid",
+    "thresholds": {
+      "valid": 0.18,
+      "violated": 0.215
+    }
+  },
+  "H3b": {
+    "decision": "not_supported",
+    "software_check": "pass",
+    "one_per_volume_violation_rate": 0.029,
+    "all_items_iid_violation_rate": 0.0,
+    "bound": 0.12846049894151543,
+    "ignoring_clustering_inflates": "not_supported",
+    "sensitivity_own_start": {
+      "violation_rate": 0.0,
+      "start_coverage_mean": 0.02,
+      "ignoring_clustering_inflates": "not_supported"
+    }
+  },
+  "H4": {
+    "decision": {
+      "S_conf": "superior",
+      "S_ent": "superior",
+      "S_pace": "superior",
+      "S_iou": "superior"
+    },
+    "degenerate_case": true,
+    "cbar": {
+      "S_agree": 0.009260536963194533,
+      "S_conf": 0.0003519199863256726,
+      "S_ent": 0.0,
+      "S_pace": 0.0,
+      "S_iou": 0.0
+    },
+    "alpha": 0.2,
+    "comparisons": {
+      "S_conf": "superior",
+      "S_ent": "superior",
+      "S_pace": "superior",
+      "S_iou": "superior"
+    },
+    "single_pass_matches_k8": false,
+    "holm_level": 0.05
+  },
+  "H5": {
+    "operating_point": {
+      "kind": "ltt",
+      "alpha": 0.3,
+      "coverage": null,
+      "cbar": 0.0795501768577385
+    },
+    "signal": "S_agree",
+    "decision": "not_supported",
+    "rejecting_cells": [],
+    "holm_level": 0.05,
+    "repair_confirmed": {}
+  },
+  "small_cell_pool": {
+    "members": {
+      "PATH": 10,
+      "US": 22
+    },
+    "n_cal": 32,
+    "signal": "S_agree",
+    "membership_alpha": 0.2,
+    "delta": 0.1,
+    "R": 200,
+    "threshold_n_cal": 33.0,
+    "pool": {
+      "alpha=0.2": {
+        "C_bar": 0.0,
+        "f_plus": 0.0,
+        "violation_freq": 0.0
+      },
+      "alpha=0.25": {
+        "C_bar": 0.0,
+        "f_plus": 0.0,
+        "violation_freq": 0.0
+      },
+      "alpha=0.3": {
+        "C_bar": 0.0036868686868686868,
+        "f_plus": 0.01,
+        "violation_freq": 0.01
+      }
+    }
+  },
+  "H6": {
+    "operating_point": {
+      "kind": "ltt",
+      "alpha": 0.3,
+      "coverage": null,
+      "cbar": 0.0795501768577385
+    },
+    "signal": "S_agree",
+    "decision": "not_supported",
+    "rejecting_cells": [],
+    "holm_level": 0.05
+  },
+  "H6b": {
+    "Delta": 0.19403669916914218,
+    "n_splits_defined": 200.0,
+    "r_clean_mean": 0.24528669916914217,
+    "r_leak_mean": 0.05125,
+    "exceed_U_clean": 0.005,
+    "exceed_U_leak": 0.0,
+    "deploy_risk_mean": 0.25377452620101726,
+    "ltt_coverage_clean": 0.010183235260747152,
+    "ltt_coverage_leak": 0.0,
+    "lower_95_one_sided": 0.09510924210419419,
+    "upper_95_one_sided": 0.30442070731290416,
+    "decision": "supported",
+    "signal": "S_agree",
+    "cells": [
+      "CT",
+      "MRI"
+    ],
+    "leaked_groups": 210,
+    "clean_groups": 279,
+    "arm_volumes": 105,
+    "deployment_volumes": 174,
+    "coverage": 0.2,
+    "operating_point": {
+      "kind": "ltt",
+      "alpha": 0.3,
+      "coverage": null,
+      "cbar": 0.0795501768577385
+    },
+    "B": 500,
+    "R": 200
+  },
+  "H6c": {
+    "signal": "S_agree",
+    "operating_point": {
+      "kind": "ltt",
+      "alpha": 0.2,
+      "coverage": null,
+      "cbar": 0.1636122348644472
+    },
+    "cbar_shift_by_alpha": {
+      "0.2": 0.1636122348644472,
+      "0.25": 0.4619667614833547,
+      "0.3": 0.6869529779463411
+    },
+    "E_shift": 0.2577818686088487,
+    "E_within": null,
+    "E_shift_ci": [
+      0.19857708256370596,
+      0.3224683702530419
+    ],
+    "p_value": 0.001996007984031936,
+    "level": 0.05,
+    "decision": "supported",
+    "E_shift_minus_within": null,
+    "E_shift_minus_within_ci": [
+      -0.12621716234742728,
+      -0.01786635257740382
+    ],
+    "ks": {
+      "ks_statistic": 0.09281961471103328,
+      "ks_pvalue": 0.01456611654679729,
+      "n_source": 571,
+      "n_target": 571,
+      "forced_abstention_source": 0.0,
+      "forced_abstention_target": 0.0
+    },
+    "n_shared_groups_dropped": 35,
+    "n_cal_shift_mean": 171.0,
+    "n_cal_within_mean": 110.0,
+    "start_coverage_shift": 0.1,
+    "start_coverage_within": 0.14999999999999997,
+    "B": 500,
+    "R": 200
+  },
+  "H7": {
+    "decision": "supported",
+    "primary": "medreasoner-soft-7b/soft-full-k8",
+    "end_to_end": [
+      "medplib-7b-2e/medplib-greedy-full"
+    ],
+    "subset": "clean_shared_strict",
+    "all_items": false,
+    "holm_level": 0.05,
+    "auroc_lower_bound": 0.6,
+    "sensitivity_all_items": "supported"
+  },
+  "unanimously_wrong": {
+    "rate": 0.24210526315789474,
+    "share_of_errors": 0.4818435754189944
+  },
+  "what_it_would_take": {
+    "W1": {
+      "alpha": 0.2,
+      "ceiling_coverage": 0.15,
+      "realised_coverage_at_ceiling": 0.15025533309284525,
+      "base_error_cw": 0.4575620883484215,
+      "risk_answering_every_masked_item": 0.4575620883484215
+    },
+    "W2": {
+      "smallest_n_E_ge_0.10": null,
+      "smallest_n_E_ge_0.20": null,
+      "label": "extrapolation: the empirical distribution stands in for the population"
+    },
+    "W3": {
+      "base_error": 0.4575620883484215,
+      "n_cal": 299,
+      "target": 0.1,
+      "reps": 1000,
+      "auroc_needed": 0.79,
+      "observed_auroc": {
+        "estimate": 0.7275019501855631,
+        "ci": [
+          0.6993305716672684,
+          0.7572324367545451
+        ]
+      }
+    },
+    "reported_in_main_text": true
+  },
+  "errors": {}
+}
